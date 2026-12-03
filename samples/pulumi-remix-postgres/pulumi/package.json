@@ -5,7 +5,7 @@
         "@types/node": "^16"
     },
     "dependencies": {
-        "@defang-io/pulumi-defang": "^0.11.8",
+        "@defang-io/pulumi-defang": "^1.1.0-beta.15",
         "@pulumi/aiven": "^6.7.2",
         "@pulumi/pulumi": "^3.0.0"
     }
