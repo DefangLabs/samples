@@ -13,7 +13,7 @@ jobs:
       pull-requests: write
     steps:
       - name: Checkout code
-        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           # Full history so the push's "before" SHA is reachable for the diff
           # below (a push can add several commits at once).
@@ -35,7 +35,7 @@ jobs:
         working-directory: scripts
 
       - name: Create / Update Template Repo Main
-        uses: actions/github-script@f28e40c7f34bde8b3046d885e986cb6290c5673b # v7
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         env:
           PUSH_TOKEN: ${{ secrets.TEMPLATES_MANAGER_TOKEN }}
         with:
