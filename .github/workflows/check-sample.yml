@@ -13,7 +13,7 @@ jobs:
       pull-requests: write
     steps:
       - name: Checkout code
-        uses: actions/checkout@v5
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
         with:
           # Fetch two to see changes in current commit
           fetch-depth: 2
@@ -42,7 +42,7 @@ jobs:
       #     cat modified.txt | xargs -n1 defang compose config -C > /dev/null
 
       - name: Add checklist to PR description
-        uses: actions/github-script@v7
+        uses: actions/github-script@f28e40c7f34bde8b3046d885e986cb6290c5673b # v7
         with:
           script: |
             const script = require('./scripts/add-checklist-to-pr.js');
@@ -58,7 +58,7 @@ jobs:
         working-directory: scripts
 
       - name: Create / Update Template Repo
-        uses: actions/github-script@v7
+        uses: actions/github-script@f28e40c7f34bde8b3046d885e986cb6290c5673b # v7
         # Dependabot-triggered pull_request runs get no access to Actions secrets
         # (GitHub restricts this the same way it does for fork PRs), so
         # TEMPLATES_MANAGER_TOKEN is empty here and this step would always fail.
