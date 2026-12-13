@@ -28,7 +28,8 @@ function generateWorkflowForSample(samplePath) {
     }
 
     if (!composeContent) {
-        return generateWorkflow(WORKFLOW_TEMPLATE, { random: [], userProvided: [] });
+        const secrets = { random: [], userProvided: [] };
+        return { workflow: generateWorkflow(WORKFLOW_TEMPLATE, secrets), secrets };
     }
 
     const secrets = extractSecretsFromCompose(composeContent);
