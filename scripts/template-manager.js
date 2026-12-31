@@ -179,7 +179,6 @@ module.exports = async ({ github, context, core }) => {
         console.log('@@ preparing git')
         execSync(`git config --global user.name 'GitHub Actions'`);
         execSync(`git config --global user.email 'actions@github.com'`);
-        execSync(`git config --unset-all http.https://github.com/.extraheader`);
 
         // this is a branch we'll use as our starting point from
         // which we'll split subtrees
