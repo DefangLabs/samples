@@ -19,7 +19,7 @@ To run the application locally, you can use the following command:
 docker compose up --build
 ```
 
-If you have a local `sessions.db` from an earlier version of this sample, delete it first. ADK 2.x does not start with the 1.x schema.
+If you have a local `sessions.db` from an earlier version of this sample, back it up if you need its history, then delete it. ADK 2.x does not start with the 1.x schema.
 
 ## Deployment
 
