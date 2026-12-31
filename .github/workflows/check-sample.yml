@@ -17,6 +17,9 @@ jobs:
         with:
           # Fetch two to see changes in current commit
           fetch-depth: 2
+          # template-manager.js pushes with its own token; a persisted
+          # GITHUB_TOKEN header would override it.
+          persist-credentials: false
 
       - name: Install Defang (nightly)
         run: |
