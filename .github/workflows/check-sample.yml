@@ -26,6 +26,8 @@ jobs:
           eval "$(curl -fsSL s.defang.io/install)"
         env:
           DEFANG_INSTALL_VERSION: nightly
+          # Anonymous GitHub API calls from shared runners get rate limited (403)
+          GITHUB_TOKEN: ${{ github.token }}
 
       - name: Run Checks
         id: checks
